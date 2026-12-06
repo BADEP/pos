@@ -10,7 +10,7 @@
             expr="//div[hasclass('orders')]//div[hasclass('state')]"
             position="after"
         >
-                <div t-if="showPrint" class="col actions p-2">Actions</div>
+            <div t-if="showPrint" class="col actions p-2">Actions</div>
         </xpath>
     </t>
 
